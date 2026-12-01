@@ -12,7 +12,7 @@
 <br>
 
 <p>
-My name is Eduardo Falcão, a Full Stack Engineer with 2+ years of professional experience shipping production web and mobile applications. I work daily with React, Next.js, React Native, TypeScript, and Node.js, owning features end-to-end from database design and API development through to deployment and CI/CD. Currently working at Nightborn, a Brussels-based agency where every client is a startup or scale-up — fast delivery, strong engineering practices, and continuous iteration are my daily reality. Passionate about clean architecture, testing strategies, and using AI tools to push development productivity further.
+My name is Eduardo Falcão, a Full Stack Engineer with 4 years of professional experience shipping production web and mobile applications. I work daily with React, Next.js, React Native, TypeScript, and Node.js, owning features end-to-end from database design and API development through to deployment and CI/CD. Currently working at Nightborn, a Brussels-based agency where every client is a startup or scale-up — fast delivery, strong engineering practices, and continuous iteration are my daily reality. Passionate about clean architecture, testing strategies, and using AI tools to push development productivity further.
 </p>
 
 <h2 align="center">⚡ Stats ⚡</h2>
